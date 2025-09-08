@@ -11,7 +11,7 @@ Code, Compile, Run and Debug online from anywhere in world.
 int main()
 {
     printf("My name is Azka Nuran Ardiansyah");
-    printf("My favorite programming language is C")
+    printf("My favorite programming language is C");
 
     return 0;
 }
